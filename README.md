@@ -23,7 +23,7 @@ Spring Boot + Kotlin + Netflix DGS subgraph that owns users. It handles `signup`
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `DB_PASSWORD` | yes | Password for the Postgres user in `spring.datasource.url` |
-| `JWT_SECRET` | yes, in practice | HMAC key for signing JWTs, at least 32 bytes. **Must be identical in the gateway.** If you leave it unset, a demo key that is checked into the code is used, so never leave it unset outside local development. |
+| `JWT_SECRET` | yes | HMAC key for signing JWTs, at least 32 bytes. **Must be identical in the gateway.** The service fails to start if it is not set. |
 | `SPRING_DATASOURCE_URL` | no | Use a different database instead of the one in `application.properties` |
 | `SPRING_DATASOURCE_USERNAME` | no | Database user (default `postgres`) |
 
